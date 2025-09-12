@@ -10,6 +10,7 @@ Important Change:
 * This is an outside link operated by a 3rd party!
 * This link now send you to the correct Token generation page and you need to follow these steps
 * You will have a popup window that asks if this is bot chat token or user scope token.  Select the BOT CHAT TOKEN!
+![BotPic](https://github.com/ekudram/ToolkitCore-Forked/blob/master/toolkitcore/Textures/UI/Wiki/TTG_TokenPopup_1.png)
 
 * The browers will send you to twitch to athorize this.  Click on Authorize.
 * At this point you may see a Capcha asking if your not a robot.  You are hopefully not.
