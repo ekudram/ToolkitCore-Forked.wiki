@@ -5,6 +5,7 @@ To utilized any of Toolkits features/add-ons you must first connect to your chan
 * Username: Your channel username. Example: If your twitch URL was streamer123, you would input **streamer123**
 * Bot Username: If you use a separate account for responding to commands, input that username here. Otherwise you can click on *Same as Channel*
 * OAuth Token: You need to authorize access for the *bot* to send messages on your accounts behalf. The link that opens when you press *[New OAuth Token](https://twitchtokengenerator.com/)* will generate access for the account you are currently logged into. If using a separate account, you will need to be logged into that account instead.
+
 Important Change:
 * This is an outside link operated by a 3rd party!
 * This link now send you to the correct Token generation page and you need to follow these steps
