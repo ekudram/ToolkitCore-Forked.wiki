@@ -6,7 +6,7 @@ Github Releases - None currently
 
 # Streamer Pages
 ***
-* [Connecting to Chat](https://github.com/ekudram/ToolkitCore-Forked/wiki/Twitch-Chat-Connection)
+* [Connecting to Chat](https://github.com/ekudram/ToolkitCore-Forked/wiki/Twitch-Chat-Connection) **!IMPORTANT CHANGE HERE**
 * [Quick Menu](https://github.com/ekudram/ToolkitCore-Forked/wiki/Quick-Menu)
 
 # Addons
