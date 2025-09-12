@@ -1,1 +1,21 @@
-Welcome to the ToolkitCore-Forked wiki!
+Welcome to the ToolkitCore wiki!
+
+Steam Link - Not Released, Beta only.
+
+Github Releases - None currently
+
+# Streamer Pages
+***
+* [Connecting to Chat](https://github.com/ekudram/ToolkitCore/wiki/Twitch-Chat-Connection)
+* [Quick Menu](https://github.com/ekudram/ToolkitCore/wiki/Quick-Menu)
+
+# Addons
+***
+* [Pawn Queue](https://github.com/ekudram/ToolkitPawnQueue/wiki)
+* [Bit Goals](https://github.com/ekudram/ToolkitBitGoals/wiki)
+* [Toolkit Creator](https://github.com/ekudram/ToolkitCreator/wiki)
+
+# Developer Pages
+***
+* [Chat Commands](https://github.com/ekudram/ToolkitCore/wiki/Toolkit-Chat-Commands)
+* [Quick Menu](https://github.com/ekudram/ToolkitCore/wiki/Quick-Menu-%5BDev%5D)
