@@ -6,8 +6,8 @@ Github Releases - None currently
 
 # Streamer Pages
 ***
-* [Connecting to Chat](https://github.com/ekudram/ToolkitCore/wiki/Twitch-Chat-Connection)
-* [Quick Menu](https://github.com/ekudram/ToolkitCore/wiki/Quick-Menu)
+* [Connecting to Chat](https://github.com/ekudram/ToolkitCore-Forked/wiki/Twitch-Chat-Connection)
+* [Quick Menu](https://github.com/ekudram/ToolkitCore-Forked/wiki/Quick-Menu)
 
 # Addons
 ***
@@ -17,5 +17,5 @@ Github Releases - None currently
 
 # Developer Pages
 ***
-* [Chat Commands](https://github.com/ekudram/ToolkitCore/wiki/Toolkit-Chat-Commands)
-* [Quick Menu](https://github.com/ekudram/ToolkitCore/wiki/Quick-Menu-%5BDev%5D)
+* [Chat Commands](https://github.com/ekudram/ToolkitCore-Forked/wiki/Toolkit-Chat-Commands)
+* [Quick Menu](https://github.com/ekudram/ToolkitCore-Forked/wiki/Quick-Menu-%5BDev%5D)
