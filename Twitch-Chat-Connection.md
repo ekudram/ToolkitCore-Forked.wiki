@@ -11,7 +11,7 @@ Important Change:
 * This link now send you to the correct Token generation page and you need to follow these steps
 * You will have a popup window that asks if this is bot chat token or user scope token.  Select the BOT CHAT TOKEN!
 * The browers will send you to twitch to athorize this.  Click on Authorize.
-* At this point you may see a Captha asking if your not a robot.  You are hopefully not.
+* At this point you may see a Capcha asking if your not a robot.  You are hopefully not.
 * Select the Access Token, this is the best option.  It will give only READ and WRITE to chat options and that is all we need for Toolkit.
 
 ## Connection
